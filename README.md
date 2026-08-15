@@ -74,3 +74,5 @@ The tested system completed 240/240 direct-router pings at 1 Gbit/s, two primary
 observation intervals produced no new kernel link transitions, DHCP remained
 assigned, and a forced-interface HTTPS request succeeded. This is a narrowly
 versioned binary workaround, not a substitute for the fix shipping upstream.
+
+OPNsense inclusion request: <https://github.com/opnsense/src/issues/318>
